@@ -2,4 +2,4 @@
 
 [Опис предметної області](https://github.com/ESEI-ZNU/Polynomials/wiki/Опис-предметної-області)  
 
-[Архітектура проекту](https://github.com/ESEI-ZNU/Polynomials/wiki/Архітектура-проэкту)
+[Архітектура проекту](https://github.com/ESEI-ZNU/Polynomials/wiki/Архітектура-проекту)
